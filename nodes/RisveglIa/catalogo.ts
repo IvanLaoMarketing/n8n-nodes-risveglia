@@ -723,6 +723,10 @@ export const eventi = [
     "name": "Chiamata rifiutata (dal telefono o da una regola di RisveglIA)"
   },
   {
+    "value": "call.missed",
+    "name": "Chiamata persa (nessuna risposta o rifiutata dal telefono)"
+  },
+  {
     "value": "label.changed",
     "name": "Etichetta di WhatsApp aggiunta o tolta"
   },

@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.11.0 - 2026-12-09
+
+- Nuovo evento «Chiamata persa (nessuna risposta o rifiutata dal telefono)» nell'attivatore: arriva una volta per chiamata WhatsApp, così un flusso può richiamare il cliente o mandargli un messaggio.
+- Per aggiornare: Impostazioni › Nodi della community › «Aggiorna», poi ricarica l'editor. I flussi già salvati continuano a funzionare.
+
 ## 0.10.0 - 2026-11-28
 
 - Nuova operazione «Salva o rinomina un contatto nella rubrica del telefono» (gruppo Contatti e trattative): un flusso dà un nome a un contatto nella rubrica del telefono collegato con il QR code, per esempio quando arriva un lead da un modulo. Solo numeri collegati con il QR code.
