@@ -494,6 +494,26 @@ export const operazioni = [
     "binary": false
   },
   {
+    "id": "utenti.elenca",
+    "method": "GET",
+    "path": "/v2/utenti",
+    "scope": "agent:write",
+    "group": "Agente AI",
+    "title": "Persone del team con email, ruolo e assenza (per il giro a turno)",
+    "idempotent": false,
+    "binary": false
+  },
+  {
+    "id": "utenti.assenza",
+    "method": "PUT",
+    "path": "/v2/utenti/{id}/assenza",
+    "scope": "agent:write",
+    "group": "Agente AI",
+    "title": "Segna una persona presente o assente nel giro a turno (id da «Persone del team» oppure io)",
+    "idempotent": false,
+    "binary": false
+  },
+  {
     "id": "fonti.elenca",
     "method": "GET",
     "path": "/v2/files",
