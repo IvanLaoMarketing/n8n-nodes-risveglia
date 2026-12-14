@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.13.0 - 2026-12-14
+
+- Nuovo evento «Contatto arrivato da un annuncio Meta (clic su WhatsApp)» nell'attivatore: parte quando qualcuno scrive su WhatsApp Business API cliccando un annuncio o un post, con titolo, testo, link e id dell'annuncio.
+- In ogni evento il contatto porta anche adSource, l'ultimo annuncio da cui ha scritto (da passare al CRM come fonte del contatto), con ctwaClid, l'identificativo del clic per le conversioni Meta.
+- Per aggiornare: Impostazioni › Nodi della community › «Aggiorna», poi ricarica l'editor. I flussi già salvati continuano a funzionare.
+
 ## 0.12.0 - 2026-12-10
 
 - Nuova operazione «Persone del team con email, ruolo e assenza» (gruppo Agente AI): un flusso abbina le persone di RisveglIA a quelle di un programma presenze.
