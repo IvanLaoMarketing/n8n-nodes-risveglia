@@ -781,5 +781,9 @@ export const eventi = [
   {
     "value": "contact.saved",
     "name": "Contatto salvato o rinominato nella rubrica del telefono"
+  },
+  {
+    "value": "contact.from_ad",
+    "name": "Contatto arrivato da un annuncio Meta (clic su WhatsApp)"
   }
 ] as const;
