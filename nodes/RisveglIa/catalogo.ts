@@ -1029,5 +1029,13 @@ export const eventi = [
   {
     "value": "contact.identified",
     "name": "Numero del contatto ora noto (anche chat provvisoria unita)"
+  },
+  {
+    "value": "contact.consent_revoked",
+    "name": "Contatto disiscritto o consenso tolto (pulsante, STOP, portale...)"
+  },
+  {
+    "value": "contact.consent_given",
+    "name": "Consenso del contatto dato o ridato (START, portale...)"
   }
 ] as const;
