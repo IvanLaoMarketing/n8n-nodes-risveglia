@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.15.0 - 2026-12-21
+
+- Nuovo evento «Contatto disiscritto o consenso tolto» nell'attivatore: parte quando qualcuno preme «Stop promozioni», scrive STOP o ferma le offerte dal menu di WhatsApp, e quando il consenso si toglie dal portale. Utile per aggiornare subito il CRM o il programma delle newsletter.
+- Nuovo evento «Consenso del contatto dato o ridato», per esempio quando qualcuno scrive START.
+- Nei dati: numero, scopo (marketing o utilità), fonte e modo. Gli eventi partono solo quando il consenso cambia davvero, non per le liste importate da file.
+- Per aggiornare: Impostazioni › Nodi della community › «Aggiorna», poi ricarica l'editor. I flussi già salvati continuano a funzionare.
+
 ## 0.14.0 - 2026-12-21
 
 - Risorsa «Campagne e automazioni» con 25 operazioni nuove: modelli di messaggio (crea, modifica, elimina, libreria, sincronizza), liste (crea, importa, modifica, elimina, ricalcola, membri) e campagne WhatsApp Business (crea, modifica, elimina, anteprima, destinatari, pausa, ritmo, annulla).
