@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.14.0 - 2026-12-21
+
+- Risorsa «Campagne e automazioni» con 25 operazioni nuove: modelli di messaggio (crea, modifica, elimina, libreria, sincronizza), liste (crea, importa, modifica, elimina, ricalcola, membri) e campagne WhatsApp Business (crea, modifica, elimina, anteprima, destinatari, pausa, ritmo, annulla).
+- Con il permesso «Campagne: avvio», che concede solo il titolare dell'account, un flusso avvia e riprende una campagna: parte alla data e ora della bozza, con gli stessi tetti del portale, e il titolare riceve un avviso a ogni avvio.
+- L'operazione «Archivio › Leggi» ora si chiama «Archivio › Esegui strumento»: i flussi già salvati non cambiano.
+- Per aggiornare: Impostazioni › Nodi della community › «Aggiorna», poi ricarica l'editor.
+
 ## 0.13.0 - 2026-12-14
 
 - Nuovo evento «Contatto arrivato da un annuncio Meta (clic su WhatsApp)» nell'attivatore: parte quando qualcuno scrive su WhatsApp Business API cliccando un annuncio o un post, con titolo, testo, link e id dell'annuncio.
