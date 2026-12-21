@@ -44,6 +44,11 @@ const esempiCorpo: Record<string, IDataObject> = {
   "webhook.iscrivi": { name: "", url: "https://", events: [] },
   "media.da-link": { url: "https://", name: "" },
   "fonti.carica": { name: "file.md", content: "" },
+  "template.crea": { connectionId: "", draft: { name: "", language: "it", category: "MARKETING", body: { text: "", examples: {} }, buttons: [] } },
+  "liste.crea": { name: "", kind: "dormienti", params: { days: 90 } },
+  "campagne.crea": { name: "", connectionId: "", templateId: "", listId: "", variables: {}, scheduledAt: "", dailyCap: 200, windowStart: 9, windowEnd: 19, weekdays: [1, 2, 3, 4, 5] },
+  "campagne.avvia": { confirm: true },
+  "campagne.ritmo": { dailyCap: 200, windowStart: 9, windowEnd: 19, weekdays: [1, 2, 3, 4, 5] },
 };
 /** Come tenere aggiornato un file delle fonti: si mostra sopra il campo di «Carica o sostituisci un file». */
 const guidaFontiCarica =
@@ -220,7 +225,7 @@ const nomiParametri: Record<string, { displayName: string; description: string }
 function proprieta(): INodeProperties[] {
   const risorse: INodePropertyOptions[] = [
     ...gruppi.map((g) => ({ name: g, value: risorsaDi(g) })),
-    { name: "Archivio", value: RISORSA_STRUMENTI, description: "Chat, messaggi, contatti, trattative, promemoria e telefonate" },
+    { name: "Archivio", value: RISORSA_STRUMENTI, description: "Letture dell'archivio (chat, messaggi, contatti, trattative, promemoria, telefonate) e strumenti dell'assistente ammessi dal token" },
   ];
   const props: INodeProperties[] = [
     { displayName: "Risorsa", name: "resource", type: "options", noDataExpression: true, options: risorse, default: risorsaDi("Messaggi") },
@@ -245,7 +250,7 @@ function proprieta(): INodeProperties[] {
       type: "options",
       noDataExpression: true,
       displayOptions: { show: { resource: [RISORSA_STRUMENTI] } },
-      options: [{ name: "Leggi", value: OPERAZIONE_STRUMENTO, action: "Leggi archivio" }],
+      options: [{ name: "Esegui Strumento", value: OPERAZIONE_STRUMENTO, action: "Esegui uno strumento" }],
       default: OPERAZIONE_STRUMENTO,
     },
     {

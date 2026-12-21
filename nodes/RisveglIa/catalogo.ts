@@ -624,12 +624,252 @@ export const operazioni = [
     "binary": false
   },
   {
+    "id": "template.sincronizza",
+    "method": "POST",
+    "path": "/v2/waba/template/sincronizza",
+    "scope": "campaigns:write",
+    "group": "Campagne e automazioni",
+    "title": "Rilegge i modelli da Meta",
+    "idempotent": false,
+    "binary": false
+  },
+  {
+    "id": "template.crea",
+    "method": "POST",
+    "path": "/v2/waba/template",
+    "scope": "campaigns:write",
+    "group": "Campagne e automazioni",
+    "title": "Crea un modello di messaggio e lo manda in revisione a Meta",
+    "idempotent": false,
+    "binary": false
+  },
+  {
+    "id": "template.modifica",
+    "method": "PUT",
+    "path": "/v2/waba/template/{id}",
+    "scope": "campaigns:write",
+    "group": "Campagne e automazioni",
+    "title": "Modifica un modello di messaggio",
+    "idempotent": false,
+    "binary": false
+  },
+  {
+    "id": "template.elimina",
+    "method": "DELETE",
+    "path": "/v2/waba/template/{id}",
+    "scope": "campaigns:write",
+    "group": "Campagne e automazioni",
+    "title": "Elimina un modello di messaggio",
+    "idempotent": false,
+    "binary": false
+  },
+  {
+    "id": "template.libreria",
+    "method": "GET",
+    "path": "/v2/waba/template/libreria",
+    "scope": "campaigns:write",
+    "group": "Campagne e automazioni",
+    "title": "Cerca nella libreria dei modelli pronti di Meta",
+    "idempotent": false,
+    "binary": false
+  },
+  {
+    "id": "template.da-libreria",
+    "method": "POST",
+    "path": "/v2/waba/template/da-libreria",
+    "scope": "campaigns:write",
+    "group": "Campagne e automazioni",
+    "title": "Crea un modello dalla libreria di Meta",
+    "idempotent": false,
+    "binary": false
+  },
+  {
     "id": "liste.elenca",
     "method": "GET",
     "path": "/v2/liste",
     "scope": "campaigns:write",
     "group": "Campagne e automazioni",
     "title": "Elenca le liste dei destinatari",
+    "idempotent": false,
+    "binary": false
+  },
+  {
+    "id": "liste.crea",
+    "method": "POST",
+    "path": "/v2/liste",
+    "scope": "campaigns:write",
+    "group": "Campagne e automazioni",
+    "title": "Crea una lista dinamica dai dati dell'archivio",
+    "idempotent": false,
+    "binary": false
+  },
+  {
+    "id": "liste.importa",
+    "method": "POST",
+    "path": "/v2/liste/importa",
+    "scope": "campaigns:write",
+    "group": "Campagne e automazioni",
+    "title": "Crea una lista da righe di numeri, con il consenso dichiarato",
+    "idempotent": false,
+    "binary": false
+  },
+  {
+    "id": "liste.modifica",
+    "method": "PATCH",
+    "path": "/v2/liste/{id}",
+    "scope": "campaigns:write",
+    "group": "Campagne e automazioni",
+    "title": "Cambia nome, soglie o numero di una lista",
+    "idempotent": false,
+    "binary": false
+  },
+  {
+    "id": "liste.elimina",
+    "method": "DELETE",
+    "path": "/v2/liste/{id}",
+    "scope": "campaigns:write",
+    "group": "Campagne e automazioni",
+    "title": "Elimina una lista",
+    "idempotent": false,
+    "binary": false
+  },
+  {
+    "id": "liste.ricalcola",
+    "method": "POST",
+    "path": "/v2/liste/{id}/ricalcola",
+    "scope": "campaigns:write",
+    "group": "Campagne e automazioni",
+    "title": "Ricalcola una lista",
+    "idempotent": false,
+    "binary": false
+  },
+  {
+    "id": "liste.membri",
+    "method": "GET",
+    "path": "/v2/liste/{id}/membri",
+    "scope": "campaigns:write",
+    "group": "Campagne e automazioni",
+    "title": "Membri di una lista con lo stato del consenso",
+    "idempotent": false,
+    "binary": false
+  },
+  {
+    "id": "campagne.elenca",
+    "method": "GET",
+    "path": "/v2/campagne",
+    "scope": "campaigns:write",
+    "group": "Campagne e automazioni",
+    "title": "Elenca le campagne con numeri, modelli e liste usabili",
+    "idempotent": false,
+    "binary": false
+  },
+  {
+    "id": "campagne.crea",
+    "method": "POST",
+    "path": "/v2/campagne",
+    "scope": "campaigns:write",
+    "group": "Campagne e automazioni",
+    "title": "Crea una campagna in bozza, anche con data e ora di partenza",
+    "idempotent": false,
+    "binary": false
+  },
+  {
+    "id": "campagne.leggi",
+    "method": "GET",
+    "path": "/v2/campagne/{id}",
+    "scope": "campaigns:write",
+    "group": "Campagne e automazioni",
+    "title": "Dettaglio e risultati di una campagna",
+    "idempotent": false,
+    "binary": false
+  },
+  {
+    "id": "campagne.modifica",
+    "method": "PUT",
+    "path": "/v2/campagne/{id}",
+    "scope": "campaigns:write",
+    "group": "Campagne e automazioni",
+    "title": "Modifica una campagna in bozza",
+    "idempotent": false,
+    "binary": false
+  },
+  {
+    "id": "campagne.elimina",
+    "method": "DELETE",
+    "path": "/v2/campagne/{id}",
+    "scope": "campaigns:write",
+    "group": "Campagne e automazioni",
+    "title": "Elimina una campagna in bozza",
+    "idempotent": false,
+    "binary": false
+  },
+  {
+    "id": "campagne.anteprima",
+    "method": "GET",
+    "path": "/v2/campagne/{id}/anteprima",
+    "scope": "campaigns:write",
+    "group": "Campagne e automazioni",
+    "title": "Riepilogo prima del via: destinatari, esclusi, costo e fine prevista",
+    "idempotent": false,
+    "binary": false
+  },
+  {
+    "id": "campagne.destinatari",
+    "method": "GET",
+    "path": "/v2/campagne/{id}/destinatari",
+    "scope": "campaigns:write",
+    "group": "Campagne e automazioni",
+    "title": "Destinatari di una campagna con lo stato di ogni messaggio",
+    "idempotent": false,
+    "binary": false
+  },
+  {
+    "id": "campagne.avvia",
+    "method": "POST",
+    "path": "/v2/campagne/{id}/avvia",
+    "scope": "campaigns:launch",
+    "group": "Campagne e automazioni",
+    "title": "Avvia una campagna: parte alla data e ora di partenza della bozza",
+    "idempotent": false,
+    "binary": false
+  },
+  {
+    "id": "campagne.pausa",
+    "method": "POST",
+    "path": "/v2/campagne/{id}/pausa",
+    "scope": "campaigns:write",
+    "group": "Campagne e automazioni",
+    "title": "Mette in pausa una campagna",
+    "idempotent": false,
+    "binary": false
+  },
+  {
+    "id": "campagne.riprendi",
+    "method": "POST",
+    "path": "/v2/campagne/{id}/riprendi",
+    "scope": "campaigns:launch",
+    "group": "Campagne e automazioni",
+    "title": "Riprende una campagna in pausa",
+    "idempotent": false,
+    "binary": false
+  },
+  {
+    "id": "campagne.ritmo",
+    "method": "POST",
+    "path": "/v2/campagne/{id}/ritmo",
+    "scope": "campaigns:write",
+    "group": "Campagne e automazioni",
+    "title": "Cambia tetto giornaliero, fascia oraria e giorni di una campagna avviata",
+    "idempotent": false,
+    "binary": false
+  },
+  {
+    "id": "campagne.annulla",
+    "method": "POST",
+    "path": "/v2/campagne/{id}/annulla",
+    "scope": "campaigns:write",
+    "group": "Campagne e automazioni",
+    "title": "Annulla una campagna avviata: chi non l'ha ricevuta non la riceve",
     "idempotent": false,
     "binary": false
   },
@@ -785,5 +1025,9 @@ export const eventi = [
   {
     "value": "contact.from_ad",
     "name": "Contatto arrivato da un annuncio Meta (clic su WhatsApp)"
+  },
+  {
+    "value": "contact.identified",
+    "name": "Numero del contatto ora noto (anche chat provvisoria unita)"
   }
 ] as const;
