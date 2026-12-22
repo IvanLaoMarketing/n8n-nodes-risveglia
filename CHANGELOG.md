@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.17.0 - 2026-12-22
+
+- Cinque operazioni nuove nella risorsa «Campagne e automazioni»: rimuovi un contatto da una lista, ripristinalo, elenca i numeri esclusi dalle campagne, escludi un numero da tutte le campagne, riammettilo.
+- Chi viene rimosso da una lista resta in rubrica e nelle altre liste, e non rientra se la lista si ricalcola o si importa di nuovo.
+- Le due scelte sono separate e non cambiano consensi, disiscrizioni, chat o automazioni. Riammettere un numero non vale come consenso.
+- Per aggiornare: Impostazioni › Nodi della community › «Aggiorna», poi ricarica l'editor. I flussi già salvati continuano a funzionare.
+
 ## 0.16.0 - 2026-12-22
 
 - Sei operazioni nuove per preparare le campagne WhatsApp Business: controlla un elenco di numeri prima di importarlo, aggiungi numeri a una lista importata, guarda che cosa manca per partire, simula insieme il calendario di più campagne dello stesso numero, metti un file della libreria nell'intestazione di una o più bozze, prepara il caricamento diretto di un file nella libreria.

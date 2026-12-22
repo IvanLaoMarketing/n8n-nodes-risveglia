@@ -784,6 +784,56 @@ export const operazioni = [
     "binary": false
   },
   {
+    "id": "liste.membri.rimuovi",
+    "method": "POST",
+    "path": "/v2/liste/{id}/rimossi",
+    "scope": "campaigns:write",
+    "group": "Campagne e automazioni",
+    "title": "Rimuove un contatto da una lista",
+    "idempotent": false,
+    "binary": false
+  },
+  {
+    "id": "liste.membri.ripristina",
+    "method": "POST",
+    "path": "/v2/liste/{id}/rimossi/ripristina",
+    "scope": "campaigns:write",
+    "group": "Campagne e automazioni",
+    "title": "Ripristina in una lista un contatto rimosso",
+    "idempotent": false,
+    "binary": false
+  },
+  {
+    "id": "campagne.esclusioni.elenca",
+    "method": "GET",
+    "path": "/v2/campagne/esclusioni",
+    "scope": "campaigns:write",
+    "group": "Campagne e automazioni",
+    "title": "Elenca i numeri esclusi dalle campagne",
+    "idempotent": false,
+    "binary": false
+  },
+  {
+    "id": "campagne.esclusioni.aggiungi",
+    "method": "POST",
+    "path": "/v2/campagne/esclusioni",
+    "scope": "campaigns:write",
+    "group": "Campagne e automazioni",
+    "title": "Esclude un numero da tutte le campagne",
+    "idempotent": false,
+    "binary": false
+  },
+  {
+    "id": "campagne.esclusioni.revoca",
+    "method": "DELETE",
+    "path": "/v2/campagne/esclusioni/{id}",
+    "scope": "campaigns:write",
+    "group": "Campagne e automazioni",
+    "title": "Riammette un numero nelle campagne future",
+    "idempotent": false,
+    "binary": false
+  },
+  {
     "id": "campagne.elenca",
     "method": "GET",
     "path": "/v2/campagne",
