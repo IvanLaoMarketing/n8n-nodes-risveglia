@@ -48,6 +48,11 @@ const esempiCorpo: Record<string, IDataObject> = {
   "liste.crea": { name: "", kind: "dormienti", params: { days: 90 } },
   "campagne.crea": { name: "", connectionId: "", templateId: "", listId: "", variables: {}, scheduledAt: "", dailyCap: 200, windowStart: 9, windowEnd: 19, weekdays: [1, 2, 3, 4, 5] },
   "campagne.avvia": { confirm: true },
+  "campagne.simula": { campaignIds: [] },
+  "campagne.allega-media": { mediaId: "", campaignIds: [] },
+  "liste.importa.anteprima": { name: "", defaultCountry: "IT", rows: [] },
+  "liste.contatti.aggiungi": { defaultCountry: "IT", rows: [] },
+  "media.prepara-caricamento": { fileName: "", byteSize: 0 },
   "campagne.ritmo": { dailyCap: 200, windowStart: 9, windowEnd: 19, weekdays: [1, 2, 3, 4, 5] },
 };
 /** Come tenere aggiornato un file delle fonti: si mostra sopra il campo di «Carica o sostituisci un file». */

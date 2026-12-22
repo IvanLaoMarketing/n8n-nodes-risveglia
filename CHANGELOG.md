@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.16.0 - 2026-12-22
+
+- Sei operazioni nuove per preparare le campagne WhatsApp Business: controlla un elenco di numeri prima di importarlo, aggiungi numeri a una lista importata, guarda che cosa manca per partire, simula insieme il calendario di più campagne dello stesso numero, metti un file della libreria nell'intestazione di una o più bozze, prepara il caricamento diretto di un file nella libreria.
+- Le campagne accettano una data limite: dopo quel giorno non parte più nulla.
+- Attenzione se importi liste: senza la data del consenso, il consenso non viene più registrato con la data di oggi. Aggiungi la data vera a ogni riga o a tutta la lista.
+- Per aggiornare: Impostazioni › Nodi della community › «Aggiorna», poi ricarica l'editor. I flussi già salvati continuano a funzionare.
+
 ## 0.15.0 - 2026-12-21
 
 - Nuovo evento «Contatto disiscritto o consenso tolto» nell'attivatore: parte quando qualcuno preme «Stop promozioni», scrive STOP o ferma le offerte dal menu di WhatsApp, e quando il consenso si toglie dal portale. Utile per aggiornare subito il CRM o il programma delle newsletter.

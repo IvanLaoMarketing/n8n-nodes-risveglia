@@ -614,6 +614,16 @@ export const operazioni = [
     "binary": false
   },
   {
+    "id": "media.prepara-caricamento",
+    "method": "POST",
+    "path": "/v2/media/caricamento",
+    "scope": "media:write",
+    "group": "Media",
+    "title": "Prepara il caricamento diretto di un file nella libreria",
+    "idempotent": false,
+    "binary": false
+  },
+  {
     "id": "template.elenca",
     "method": "GET",
     "path": "/v2/waba/template",
@@ -714,6 +724,26 @@ export const operazioni = [
     "binary": false
   },
   {
+    "id": "liste.importa.anteprima",
+    "method": "POST",
+    "path": "/v2/liste/importa/anteprima",
+    "scope": "campaigns:write",
+    "group": "Campagne e automazioni",
+    "title": "Controlla un elenco di numeri prima di importarlo, senza salvare nulla",
+    "idempotent": false,
+    "binary": false
+  },
+  {
+    "id": "liste.contatti.aggiungi",
+    "method": "POST",
+    "path": "/v2/liste/{id}/contatti",
+    "scope": "campaigns:write",
+    "group": "Campagne e automazioni",
+    "title": "Aggiunge numeri a una lista importata",
+    "idempotent": false,
+    "binary": false
+  },
+  {
     "id": "liste.modifica",
     "method": "PATCH",
     "path": "/v2/liste/{id}",
@@ -760,6 +790,36 @@ export const operazioni = [
     "scope": "campaigns:write",
     "group": "Campagne e automazioni",
     "title": "Elenca le campagne con numeri, modelli e liste usabili",
+    "idempotent": false,
+    "binary": false
+  },
+  {
+    "id": "campagne.prontezza",
+    "method": "GET",
+    "path": "/v2/campagne/prontezza",
+    "scope": "campaigns:write",
+    "group": "Campagne e automazioni",
+    "title": "Che cosa è pronto per le campagne e che cosa manca, con chi può completarlo",
+    "idempotent": false,
+    "binary": false
+  },
+  {
+    "id": "campagne.simula",
+    "method": "POST",
+    "path": "/v2/campagne/simula",
+    "scope": "campaigns:write",
+    "group": "Campagne e automazioni",
+    "title": "Simula insieme il calendario di più campagne dello stesso numero",
+    "idempotent": false,
+    "binary": false
+  },
+  {
+    "id": "campagne.allega-media",
+    "method": "POST",
+    "path": "/v2/campagne/allegati",
+    "scope": "campaigns:write",
+    "group": "Campagne e automazioni",
+    "title": "Mette un file della libreria nell'intestazione di una o più bozze",
     "idempotent": false,
     "binary": false
   },
