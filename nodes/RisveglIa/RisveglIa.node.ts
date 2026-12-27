@@ -37,6 +37,12 @@ const esempiCorpo: Record<string, IDataObject> = {
   "invii.crea": { kind: "testo", conversationId: "", text: "" },
   "etichette.crea": { name: "" },
   "chat.etichette": { labelIds: [] },
+  "chat.da-leggere": { unread: true },
+  "chat.risolta": { resolved: true },
+  "chat.presenza": { stato: "scrive" },
+  "chat.assegna": { userId: "" },
+  "messaggio.segna": { kind: "importante", on: true },
+  "programmati.modifica": { scheduledAt: "", text: "" },
   "promemoria.crea": { title: "", chatId: "", dueAt: "", timezone: "Europe/Rome" },
   "promemoria.aggiorna": { status: "done", version: 1 },
   "trattative.card.crea": { chatId: "" },
@@ -63,7 +69,8 @@ const guidaFontiCarica =
 const guidaInviiCrea =
   'Testo: {"kind":"testo","conversationId":"…","text":"…"}. File della libreria (foto, video, documento, vocale): {"kind":"allegato","conversationId":"…","mediaId":"…","caption":"…","asVoiceNote":true}. ' +
   'Sondaggio: {"kind":"contenuto","conversationId":"…","content":{"type":"sondaggio","question":"…","options":["Sì","No"],"multipleAnswers":false}}. ' +
-  'Posizione: {"type":"posizione","latitude":43.77,"longitude":11.25,"name":"…"}. Contatto: {"type":"contatto","name":"…","phone":"+39…"}. Il sondaggio va solo con il QR code; un file da un link si importa prima con «Importa un file da un link».';
+  'Posizione: {"type":"posizione","latitude":43.77,"longitude":11.25,"name":"…"}. Contatto: {"type":"contatto","name":"…","phone":"+39…"}. Il sondaggio va solo con il QR code; un file da un link si importa prima con «Importa un file da un link». ' +
+  'Modifica entro 15 minuti: {"kind":"modifica","conversationId":"…","messageId":"…","text":"…"}. Elimina per tutti entro 48 ore: {"kind":"eliminazione","conversationId":"…","messageId":"…"}. Reazione: {"kind":"reazione","conversationId":"…","messageId":"…","emoji":"👍"}. Qui messageId va senza il prefisso «wa:». Modifica, eliminazione e reazione vanno solo con il QR code.';
 const esempiQuery: Record<string, IDataObject> = {
   "invii.elenca": { conversationId: "" },
   "allegati.elenca": { messageId: "" },
@@ -409,7 +416,7 @@ export class RisveglIa implements INodeType {
         let path: string = op.path;
         for (const nome of parametriDi(op)) {
           // Gli allegati compaiono nei messaggi come media:<id>: il prefisso si accetta e si toglie.
-          const valore = String(this.getNodeParameter(`percorso_${nome}`, i)).trim().replace(/^media:/i, "");
+          const valore = String(this.getNodeParameter(`percorso_${nome}`, i)).trim().replace(/^(?:media|wa):/i, "");
           if (!/^[A-Za-z0-9-]{1,64}$/.test(valore)) throw new NodeOperationError(this.getNode(), `Valore non valido per ${nomiParametri[nome]?.displayName ?? nome}.`, { itemIndex: i });
           path = path.replace(`{${nome}}`, valore);
         }

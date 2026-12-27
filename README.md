@@ -38,6 +38,7 @@ Il token dà accesso ai tuoi dati: tienilo riservato e, se non ti serve più, re
 - **Chiave di idempotenza.** «Invia un messaggio» e «Crea promemoria» accettano una chiave di idempotenza. Se il workflow ripete la stessa chiamata con la stessa chiave, il messaggio parte una volta sola.
 - **Elenchi.** Le risposte che contengono un elenco arrivano come un solo elemento. Per lavorare un elemento alla volta usa **Split Out**.
 - **Allegati e vocali.** «Allegati» elenca immagini, vocali, video e documenti di un messaggio o di una chat; «Scarica il file di un allegato» li passa ai nodi successivi come dato binario; «Trascrivi un vocale» usa la chiave AI salvata nell'account. «Testo leggibile di un allegato» restituisce come testo PDF, Word, Excel, PowerPoint, TXT, MD e CSV, oltre ai vocali già trascritti. Gli id si possono incollare anche nella forma `media:<id>`.
+- **Gestione delle chat.** Segni una chat risolta o da leggere, la assegni a una persona del team, segni un messaggio come importante o lo fissi e vedi chi ha letto un messaggio in un gruppo. «Mostra sta scrivendo» accetta `{"stato": "scrive"}`, `"registra"` o `"fermo"` e funziona solo con i numeri collegati con QR code. Per modificare o eliminare un messaggio inviato usa l'operazione di invio con `kind` `modifica` o `eliminazione`, nei tempi di WhatsApp; nel corpo l'id del messaggio va senza il prefisso `wa:`. Cancellare una chat intera non è possibile da n8n.
 - **Limiti.** Valgono le stesse regole e gli stessi limiti di invio del portale RisveglIA.
 
 ## Sviluppo
