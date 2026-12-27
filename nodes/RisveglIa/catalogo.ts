@@ -54,6 +54,126 @@ export const operazioni = [
     "binary": false
   },
   {
+    "id": "chat.da-leggere",
+    "method": "PUT",
+    "path": "/v2/chats/{id}/da-leggere",
+    "scope": "crm:write",
+    "group": "Messaggi",
+    "title": "Segna una chat come da leggere, o letta fino in fondo",
+    "idempotent": false,
+    "binary": false
+  },
+  {
+    "id": "chat.risolta",
+    "method": "PUT",
+    "path": "/v2/chats/{id}/risolta",
+    "scope": "crm:write",
+    "group": "Messaggi",
+    "title": "Segna una chat come risolta o la riapre",
+    "idempotent": false,
+    "binary": false
+  },
+  {
+    "id": "chat.presenza",
+    "method": "POST",
+    "path": "/v2/chats/{id}/presenza",
+    "scope": "messages:send",
+    "group": "Messaggi",
+    "title": "Mostra «sta scrivendo» o «sta registrando» in una chat (solo QR code)",
+    "idempotent": false,
+    "binary": false
+  },
+  {
+    "id": "chat.assegnatario",
+    "method": "GET",
+    "path": "/v2/chats/{id}/assegnatario",
+    "scope": "sources:read",
+    "group": "Messaggi",
+    "title": "A chi è assegnata una chat e a chi si può assegnare",
+    "idempotent": false,
+    "binary": false
+  },
+  {
+    "id": "chat.assegna",
+    "method": "PUT",
+    "path": "/v2/chats/{id}/assegnatario",
+    "scope": "crm:write",
+    "group": "Messaggi",
+    "title": "Assegna una chat a una persona del team o toglie l'assegnazione",
+    "idempotent": false,
+    "binary": false
+  },
+  {
+    "id": "chat.segni",
+    "method": "GET",
+    "path": "/v2/chats/{id}/segni",
+    "scope": "sources:read",
+    "group": "Messaggi",
+    "title": "Messaggi importanti e fissati di una chat",
+    "idempotent": false,
+    "binary": false
+  },
+  {
+    "id": "messaggio.segna",
+    "method": "PUT",
+    "path": "/v2/messaggi/{id}/segno",
+    "scope": "crm:write",
+    "group": "Messaggi",
+    "title": "Segna un messaggio come importante o lo fissa nella chat",
+    "idempotent": false,
+    "binary": false
+  },
+  {
+    "id": "messaggio.conferme",
+    "method": "GET",
+    "path": "/v2/messaggi/{id}/conferme",
+    "scope": "sources:read",
+    "group": "Messaggi",
+    "title": "Chi ha letto un messaggio mandato in un gruppo (solo QR code)",
+    "idempotent": false,
+    "binary": false
+  },
+  {
+    "id": "programmati.elenca",
+    "method": "GET",
+    "path": "/v2/invii/programmati",
+    "scope": "messages:send",
+    "group": "Messaggi",
+    "title": "Messaggi programmati in attesa e non partiti",
+    "idempotent": false,
+    "binary": false
+  },
+  {
+    "id": "programmati.modifica",
+    "method": "PATCH",
+    "path": "/v2/invii/{id}",
+    "scope": "messages:send",
+    "group": "Messaggi",
+    "title": "Cambia data o testo di un messaggio programmato",
+    "idempotent": false,
+    "binary": false
+  },
+  {
+    "id": "programmati.invia-ora",
+    "method": "POST",
+    "path": "/v2/invii/{id}/invia-ora",
+    "scope": "messages:send",
+    "group": "Messaggi",
+    "title": "Manda subito un messaggio programmato",
+    "idempotent": false,
+    "binary": false
+  },
+  {
+    "id": "programmati.riprova",
+    "method": "POST",
+    "path": "/v2/invii/{id}/riprova",
+    "scope": "messages:send",
+    "group": "Messaggi",
+    "title": "Riprova un messaggio programmato non partito",
+    "idempotent": false,
+    "binary": false
+  },
+  {
     "id": "invii.impostazioni",
     "method": "GET",
     "path": "/v2/invii/impostazioni",

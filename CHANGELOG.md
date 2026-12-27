@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.18.0 - 2026-12-27
+
+- Dodici operazioni nuove nella risorsa «Messaggi». Sulle chat: segna risolta o riapri, segna da leggere o letta, mostra «sta scrivendo» o «sta registrando», guarda a chi è assegnata e assegnala a una persona del team.
+- Sui messaggi: segna un messaggio come importante o fissalo, elenca quelli importanti e fissati di una chat, guarda chi ha letto un messaggio mandato in un gruppo.
+- Sui messaggi programmati: elenco di quelli in attesa e non partiti, cambio di data o testo, invio immediato, nuovo tentativo.
+- «Sta scrivendo» e «chi ha letto» funzionano solo con i numeri collegati con il QR code. Segnare una chat come letta può mandare le spunte blu al contatto.
+- Il campo «ID» accetta gli id dei messaggi anche nella forma `wa:<id>`, come arrivano dalle letture.
+- Per aggiornare: Impostazioni › Nodi della community › «Aggiorna», poi ricarica l'editor. I flussi già salvati continuano a funzionare.
+
 ## 0.17.0 - 2026-12-22
 
 - Cinque operazioni nuove nella risorsa «Campagne e automazioni»: rimuovi un contatto da una lista, ripristinalo, elenca i numeri esclusi dalle campagne, escludi un numero da tutte le campagne, riammettilo.
