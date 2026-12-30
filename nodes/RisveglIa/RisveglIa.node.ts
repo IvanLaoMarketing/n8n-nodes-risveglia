@@ -67,9 +67,10 @@ const guidaFontiCarica =
   "Con lo stesso nome il file nuovo sostituisce il precedente appena è pronto; se il contenuto non è cambiato non si carica nulla (outcome «invariato»). Va nelle fonti generali dell'agente.";
 /** Come scrivere il corpo di «Invia in una chat» per i tipi diversi dal testo: si mostra sopra il campo. */
 const guidaInviiCrea =
-  'Testo: {"kind":"testo","conversationId":"…","text":"…"}. File della libreria (foto, video, documento, vocale): {"kind":"allegato","conversationId":"…","mediaId":"…","caption":"…","asVoiceNote":true}. ' +
+  'Testo: {"kind":"testo","conversationId":"…","text":"…"}. File della libreria (foto, video, documento, vocale): {"kind":"allegato","conversationId":"…","mediaId":"…","caption":"…"}; un audio parte come nota vocale. ' +
   'Sondaggio: {"kind":"contenuto","conversationId":"…","content":{"type":"sondaggio","question":"…","options":["Sì","No"],"multipleAnswers":false}}. ' +
   'Posizione: {"type":"posizione","latitude":43.77,"longitude":11.25,"name":"…"}. Contatto: {"type":"contatto","name":"…","phone":"+39…"}. Il sondaggio va solo con il QR code; un file da un link si importa prima con «Importa un file da un link». ' +
+  'Programmare: aggiungi "scheduledAt" (data e ora con il fuso, da 1 minuto a 90 giorni) a testo, file, sondaggio, posizione, contatto o evento, accanto a kind. Per esempio {"kind":"allegato","conversationId":"…","mediaId":"…","caption":"…","scheduledAt":"2027-01-15T08:30:00+01:00"}; con un\'espressione, $now.plus({ hours: 2 }).toISO(). ' +
   'Modifica entro 15 minuti: {"kind":"modifica","conversationId":"…","messageId":"…","text":"…"}. Elimina per tutti entro 48 ore: {"kind":"eliminazione","conversationId":"…","messageId":"…"}. Reazione: {"kind":"reazione","conversationId":"…","messageId":"…","emoji":"👍"}. Qui messageId va senza il prefisso «wa:». Modifica, eliminazione e reazione vanno solo con il QR code.';
 const esempiQuery: Record<string, IDataObject> = {
   "invii.elenca": { conversationId: "" },
@@ -163,7 +164,7 @@ function campiNumero(): INodeProperties[] {
       description: "Canale Automatico con un testo, fuori dalle 24 ore e senza QR code: parte questo template invece di rifiutare",
     },
     coppie("Variabili del template di riserva", "variabiliRiserva", "Valori delle variabili del template di riserva"),
-    { displayName: "Fonte Consenso", name: "consensoFonte", type: "string", default: "", displayOptions: suNumero, description: "Obbligatoria per il primo messaggio a un numero nuovo: dove ha dato il consenso, per esempio il modulo del sito" },
+    { displayName: "Fonte Consenso", name: "consensoFonte", type: "string", default: "", displayOptions: suNumero, description: "Facoltativa: con la dichiarazione unica sul consenso attiva (Impostazioni › Consensi di RisveglIA) lasciala vuota. Se la compili, il consenso viene registrato sul contatto." },
     { displayName: "Data Consenso", name: "consensoData", type: "dateTime", default: "", displayOptions: suNumero },
     {
       displayName: "Scopo Consenso",
@@ -171,6 +172,7 @@ function campiNumero(): INodeProperties[] {
       type: "options",
       default: "utilita",
       displayOptions: suNumero,
+      description: "Vale solo se compili la fonte. Per un template Marketing scegli Marketing.",
       options: [
         { name: "Servizio", value: "utilita" },
         { name: "Marketing", value: "marketing" },
