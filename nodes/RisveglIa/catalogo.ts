@@ -19,7 +19,7 @@ export const operazioni = [
     "path": "/v2/invii",
     "scope": "messages:send",
     "group": "Messaggi",
-    "title": "Invia in una chat: testo, file della libreria (foto, video, documento, vocale), sondaggio, posizione, contatto, evento, reazione, modifica o eliminazione",
+    "title": "Invia in una chat, subito o alla data scelta: testo, file della libreria (foto, video, documento, vocale), sondaggio, posizione, contatto, evento, reazione, modifica o eliminazione",
     "idempotent": true,
     "binary": false
   },
@@ -400,6 +400,76 @@ export const operazioni = [
     "scope": "crm:write",
     "group": "Contatti e trattative",
     "title": "Registra un consenso o una disiscrizione",
+    "idempotent": false,
+    "binary": false
+  },
+  {
+    "id": "consensi.disiscritti",
+    "method": "GET",
+    "path": "/v2/consensi/disiscritti",
+    "scope": "contacts:read",
+    "group": "Contatti e trattative",
+    "title": "Elenca i contatti disiscritti, per allineare un CRM",
+    "idempotent": false,
+    "binary": false
+  },
+  {
+    "id": "campi.elenca",
+    "method": "GET",
+    "path": "/v2/campi",
+    "scope": "contacts:read",
+    "group": "Contatti e trattative",
+    "title": "Elenca i campi dei contatti (località, via, scadenza...)",
+    "idempotent": false,
+    "binary": false
+  },
+  {
+    "id": "campi.crea",
+    "method": "POST",
+    "path": "/v2/campi",
+    "scope": "campaigns:write",
+    "group": "Contatti e trattative",
+    "title": "Crea un campo dei contatti",
+    "idempotent": false,
+    "binary": false
+  },
+  {
+    "id": "campi.persona.leggi",
+    "method": "GET",
+    "path": "/v2/campi/persona",
+    "scope": "contacts:read",
+    "group": "Contatti e trattative",
+    "title": "Legge i campi di una persona",
+    "idempotent": false,
+    "binary": false
+  },
+  {
+    "id": "campi.persona.scrivi",
+    "method": "PUT",
+    "path": "/v2/campi/persona",
+    "scope": "crm:write",
+    "group": "Contatti e trattative",
+    "title": "Scrive, svuota o ripristina un campo di una persona",
+    "idempotent": false,
+    "binary": false
+  },
+  {
+    "id": "campi.rinomina",
+    "method": "PATCH",
+    "path": "/v2/campi/{id}",
+    "scope": "campaigns:write",
+    "group": "Contatti e trattative",
+    "title": "Rinomina un campo dei contatti",
+    "idempotent": false,
+    "binary": false
+  },
+  {
+    "id": "campi.elimina",
+    "method": "DELETE",
+    "path": "/v2/campi/{id}",
+    "scope": "campaigns:write",
+    "group": "Contatti e trattative",
+    "title": "Elimina un campo e i suoi valori",
     "idempotent": false,
     "binary": false
   },

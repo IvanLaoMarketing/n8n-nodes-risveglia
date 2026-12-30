@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.19.0 - 2026-12-30
+
+- Programmare un messaggio vale per tutti i contenuti: testo, file della libreria (foto, video, documento, vocale), sondaggio, posizione, contatto ed evento. Nell'operazione «Invia in una chat» aggiungi `scheduledAt` al corpo, con data, ora e fuso, da 1 minuto a 90 giorni; la guida sopra il campo porta un esempio pronto.
+- Sei operazioni nuove nella risorsa «Contatti e trattative» per i campi dei contatti (località, via, scadenza): elenca, crea, rinomina ed elimina un campo, leggi e scrivi i campi di una persona. Eliminare un campo cancella anche i suoi valori.
+- Per aggiornare: Impostazioni › Nodi della community › «Aggiorna», poi ricarica l'editor. I flussi già salvati continuano a funzionare.
+
 ## 0.18.0 - 2026-12-27
 
 - Dodici operazioni nuove nella risorsa «Messaggi». Sulle chat: segna risolta o riapri, segna da leggere o letta, mostra «sta scrivendo» o «sta registrando», guarda a chi è assegnata e assegnala a una persona del team.
